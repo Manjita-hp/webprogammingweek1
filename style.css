@@ -1,0 +1,364 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #fff0f5;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.site-header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #fce7f3;
+    color: #6b2c64;
+}
+
+.site-header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.site-header p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6b2c64;
+    padding: 10px 20px;
+    color: white;
+    position: relative;
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links, .nav-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 8px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #c06bb3;
+    border-radius: 6px;
+}
+
+.nav-buttons button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #c06bb3;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+    background-color: #ad5aa0;
+}
+
+/* ===== HAMBURGER ===== */
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .nav-links, .nav-buttons {
+        display: none;
+        flex-direction: column;
+        background-color: #6b2c64;
+        width: 100%;
+        position: absolute;
+        left: 0;
+        top: 50px;
+        padding: 10px;
+    }
+    .nav-links.show, .nav-buttons.show {
+        display: flex;
+    }
+    .menu-icon {
+        display: block;
+    }
+}
+
+/* ===== COLLECTIONS ===== */
+.collections {
+    text-align: center;
+    padding: 25px 0;
+    background: #faedf7;
+}
+
+.collections ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.collections ul li {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.collections ul li:hover {
+    transform: translateY(-5px);
+    color: #c06bb3;
+}
+
+/* ===== FEATURED PRODUCTS ===== */
+.product-gallery {
+    padding: 30px 20px;
+    display: flex;
+    flex-wrap: wrap; /* allow wrapping to next line */
+    gap: 25px;
+    justify-content: center; /* center all products */
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    width: 220px; /* ensure all cards have same width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px; /* make all images same height */
+    object-fit: cover; /* crop/fit images neatly */
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card button {
+    margin-top: 8px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #c06bb3;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background: #ad5aa0;
+}
+
+/* ===== PRODUCT DETAIL ===== */
+.product-page {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff0f8;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.product-page img {
+    width: 320px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-page p {
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.add-cart {
+    background: #c06bb3;
+    color: white;
+}
+.back-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 15px;
+    background-color: #f4a1c1; /* soft pink */
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #c06bb3; /* your main button color */
+    transform: translateY(-2px);
+}
+
+
+/* ===== CONTACT PAGE ===== */
+.contact-info {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fce4f7;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #2a2e55;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+/* FAQ & Live Chat */
+.faq-live {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.faq-box, .card.center {
+  flex: 1;
+  min-width: 300px;
+  background: #262c47;
+  color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.faq-box:hover, .card.center:hover {
+  transform: translateY(-5px);
+}
+
+.faq-box h3, .card.center h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.faq-box button, .card.center button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  background: #c06bb3;
+  border: none;
+  color: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s;
+}
+
+.faq-box button:hover, .card.center button:hover {
+  background: #ad5aa0;
+}
+
+/* Contact Form */
+.contact-form .form-card {
+  max-width: 700px;
+  margin: 30px auto;
+  background: #fce4f7;
+  color: #2a2e55;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-form .form-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-form form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.contact-form textarea {
+  height: 100px;
+  resize: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: none;
+  border-color: #c06bb3;
+}
+
+/* Submit Button */
+.contact-form button.pink {
+  width: 100%;
+  padding: 12px 0;
+  background: #c06bb3;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button.pink:hover {
+  background: #ad5aa0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .faq-live {
+    flex-direction: column;
+  }
+}

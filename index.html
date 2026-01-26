@@ -4,97 +4,81 @@
     <meta charset="UTF-8">
     <title>Pastel Beauty</title>
     <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Header -->
-<header>
+<header class="site-header">
     <h1>Pastel Beauty</h1>
     <p>Soft Colors. Everyday Confidence.</p>
-    <hr>
 </header>
 
-<!-- Navigation -->
-<nav>
-    <p>
-        <a href="index.html">Home</a> |
-        <a href="#">Collections</a> |
-        <a href="#">New Arrivals</a> |
-        <a href="#">About</a> |
-        <a href="#">Contact</a> |
-        <a href="#">Track Orders</a>
-    </p>
-    <hr>
-    <button onclick="location.href='login.html'">Login</button>
-    <button onclick="location.href='cart.html'">Cart</button>
+<nav class="navbar">
+    <div class="logo">Pastel Beauty</div>
+    <span class="menu-icon" onclick="toggleMenu()">☰</span>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Track Orders</a></li>
+    </ul>
+
+    <div class="nav-buttons" id="navButtons">
+        <button onclick="location.href='login.html'">Login</button>
+        <button onclick="location.href='cart.html'">Cart</button>
+    </div>
 </nav>
 
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+    document.getElementById("navButtons").classList.toggle("show");
+}
+</script>
 
-<section>
-    <h2>About Pastel Beauty</h2>
-    <p>
-        Pastel Beauty is a modern makeup brand focused on clean looks,
-        minimal design, and wearable colors. 
-    </p>
-    <hr>
-</section>
-
-<!-- Collections -->
-<section>
-    <h2>Our Collections</h2>
+<section class="collections">
     <ul>
         <li>Face Makeup</li>
         <li>Lip Essentials</li>
         <li>Eye Collection</li>
         <li>Makeup Tools</li>
     </ul>
-    <hr>
 </section>
 
-<!-- Product Gallery -->
-<section id="gallery">
-    <h2>Featured Products</h2>
-
-    <a href="product1.html">
-        <img src="image1.png" alt="Blush" width="300
-    </a>
-
-    <a href="product2.html">
-        <img src="image2.png" alt="Lipliner" width="300">
-    </a>
-
-    <a href="product3.html">
-        <img src="image3.png" alt="Soft Creamy Lipstick" width="300">
-    </a>
-
-    <a href="product4.html">
-        <img src="image4.png" alt="Intense Noir Kajal" width="300">
-    </a>
-
-    <a href="product5.html">
-        <img src="image5.png" alt="Dewy Highlighter" width="300">
-    </a>
-      <a href="product6.html">
-        <img src="image6.png" alt="Brush Set" width="300">
-    </a>
-
-    <p>Click any product image to view details.</p>
-    <hr>
-</section>
-
-<!-- Contact -->
 <section>
-    <h2>Get in Touch</h2>
-    <p><strong>Pastel Beauty</strong></p>
-    <p>Kathmandu, Nepal</p>
-    <p>Email: beautypastel@.com
-    <p>Phone: +977-9807835290
-    <hr>
+    <h2 style="text-align:center; margin: 30px 0;">Featured Products</h2>
+    <div class="product-gallery">
+        <div class="product-card">
+            <img src="image1.png" alt="Blush">
+            <button onclick="location.href='product1.html'">View Details</button>
+        </div>
+        <div class="product-card">
+            <img src="image2.png" alt="Lipliner">
+            <button onclick="location.href='product2.html'">View Details</button>
+        </div>
+        <div class="product-card">
+            <img src="image3.png" alt="Lipstick">
+            <button onclick="location.href='product3.html'">View Details</button>
+        </div>
+        <div class="product-card">
+            <img src="image4.png" alt="Kajal">
+            <button onclick="location.href='product4.html'">View Details</button>
+        </div>
+        <div class="product-card">
+            <img src="image5.png" alt="Highlighter">
+            <button onclick="location.href='product5.html'">View Details</button>
+        </div>
+        <div class="product-card">
+            <img src="image6.png" alt="Brush Set">
+            <button onclick="location.href='product6.html'">View Details</button>
+        </div>
+    </div>
 </section>
 
-<!-- Footer -->
-<footer>
-    <p>&copy; 2026 Pastel Beauty</p>
+<footer class="site-footer">
+    &copy; 2026 Pastel Beauty
 </footer>
 
 </body>
