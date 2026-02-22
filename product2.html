@@ -1,21 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <title>Lip Liner</title>
-    <link rel="icon" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Highlighter - Pastel Beauty</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<section class="product">
-    <h1>Lip Liner</h1>
-    <hr>
-    <img src="image2.png" alt="Lip Liner" width="350">
-    <p><strong>Description:</strong> Smooth, long-lasting lip liner to define and enhance your lips. 100% cruelty-free and vegan.</p>
-    <p><strong>Shade:</strong> Warm Mocha</p>
-    <p><strong>Price:</strong> NPR 500</p>
-    <p><a href="index.html">← Back to Product Gallery</a></p>
-</section>
+  <a href="index.html" class="btn btn-pastel back-btn-top-left shadow-sm">← Back to Gallery</a>
+
+  <header class="site-header">
+    <h1>Product Detail</h1>
+  </header>
+
+  <nav class="navbar navbar-expand-lg sticky-top px-4 shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Pastel Beauty</a>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <div class="row items-center">
+      <div class="col-md-6 text-center">
+        <div class="bg-white rounded-5 p-4 shadow-sm">
+          <img src="image2.png" class="img-fluid rounded" alt="Precision Lipliner"
+            style="max-height: 400px; object-fit: contain;">
+        </div>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0">
+        <div class="ps-md-5">
+          <h1 class="display-5 fw-bold mb-3" style="color: var(--pastel-dark-pink);">Precision Lipliner</h1>
+          <p class="lead text-muted mb-4">Define and shape your lips with ease. Our creamy formula ensures a smooth
+            application every time.</p>
+
+          <div class="d-flex align-items-center mb-4">
+            <span class="price-tag fs-2 me-3">NPR 550</span>
+            <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">In Stock</span>
+          </div>
+
+          <div class="mb-4">
+            <h5 class="fw-bold mb-2">Product Description</h5>
+            <p class="text-muted">The Precision Lipliner is designed for those who want a perfectly contoured pout. It
+              prevents lipstick from feathering and lasts all day. Infused with vitamin E for added comfort.</p>
+          </div>
+
+          <div class="mb-4">
+            <h5 class="fw-bold mb-2">Key Features</h5>
+            <ul class="text-muted">
+              <li>Creamy & smudge-proof</li>
+              <li>Prevents feathering</li>
+              <li>Long-lasting wear</li>
+              <li>Available in 12 shades</li>
+            </ul>
+          </div>
+
+          <div class="d-grid gap-2 d-md-flex mt-5">
+            <button class="btn btn-pastel btn-lg px-5 shadow-sm" onclick="alert('Added to cart!')">Add to Cart</button>
+            <button class="btn btn-outline-dark btn-lg px-5 rounded-pill shadow-sm">Favorite</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="site-footer">
+    &copy; 2026 Pastel Beauty
+  </footer>
 
 </body>
+
 </html>
